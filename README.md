@@ -6,7 +6,7 @@
   &nbsp; · &nbsp; <a href="#tecnologias">Tecnologías</a>
 </p>
 
-## `01` Sobre mí
+## <img src="./section-1.svg" alt="01" width="46" align="absmiddle"> Sobre mí
 
 Soy **Daniel Navas**, AI Trainer en **Anyone AI**. Evalúo interfaces web generadas por IA: comparo el resultado con los requisitos, identifico problemas visuales y funcionales y documento cómo reproducirlos.
 
@@ -14,7 +14,7 @@ Estoy en la etapa final de Ingeniería de Sistemas en la Universidad de La Guaji
 
 <a id="proyectos"></a>
 
-## `02` Proyectos
+## <img src="./section-2.svg" alt="02" width="46" align="absmiddle"> Proyectos
 
 <table>
 <tr>
@@ -69,6 +69,6 @@ Propuesta web para presentar el centenario de Maicao, La Guajira.
 
 <a id="tecnologias"></a>
 
-## `03` Tecnologías
+## <img src="./section-3.svg" alt="03" width="46" align="absmiddle"> Tecnologías
 
 <img src="./stack.svg" width="100%" alt="Aplicaciones: React, JavaScript, Flutter, Dart, Kotlin y Room. Servicios: Python, FastAPI, Node.js, MySQL, Docker y PostgreSQL.">
