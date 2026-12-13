@@ -4,11 +4,11 @@
 <a href="https://www.linkedin.com/in/daniel-de-jesus-navas-cadena-988089250/"><img src="./nav-0.svg" width="90" alt="LinkedIn ↗"></a> <a href="#proyectos"><img src="./nav-1.svg" width="90" alt="Proyectos"></a> <a href="#tecnologias"><img src="./nav-2.svg" width="102" alt="Tecnologías"></a> 
 </p>
 
-<picture><source media="(max-width: 650px)" srcset="./section-1-mobile.svg"><img src="./section-1.svg" width="100%" alt="Sobre mí — Soy Daniel Navas, AI Trainer en Anyone AI. Evalúo interfaces web generadas por IA, identifico problemas visuales y funcionales y documento cómo reproducirlos. Estoy en la etapa final de Ingeniería de Sistemas en la Universidad de La Guajira. Desarrollo aplicaciones web y móviles, las conecto con APIs y bases de datos y escribo pruebas automatizadas."></picture>
+<picture><source media="(max-width: 650px)" srcset="./panel-1-mobile.svg"><img src="./panel-1.svg" width="100%" alt="Sobre mí — Soy Daniel Navas, AI Trainer en Anyone AI. Evalúo interfaces web generadas por IA, identifico problemas visuales y funcionales y documento cómo reproducirlos. Estoy en la etapa final de Ingeniería de Sistemas en la Universidad de La Guajira. Desarrollo aplicaciones web y móviles, las conecto con APIs y bases de datos y escribo pruebas automatizadas."></picture>
 
 <a id="proyectos"></a>
 
-<picture><source media="(max-width: 650px)" srcset="./section-2-mobile.svg"><img src="./section-2.svg" width="100%" alt="Proyectos"></picture>
+<picture><source media="(max-width: 650px)" srcset="./panel-2-mobile.svg"><img src="./panel-2.svg" width="100%" alt="Proyectos"></picture>
 
 <p align="center">
 <a href="https://github.com/Navas20/libroshop-ecommerce"><img src="./project-1.svg" width="418" alt="Libroshop — Tienda de libros con catálogo y flujo de compra. React, Node.js, MySQL"></a> <a href="https://github.com/Navas20/VentaSmart"><img src="./project-2.svg" width="418" alt="VentaSmart — Aplicación móvil de comercio electrónico. Flutter, Dart"></a>
@@ -24,6 +24,6 @@
 
 <a id="tecnologias"></a>
 
-<picture><source media="(max-width: 650px)" srcset="./section-3-mobile.svg"><img src="./section-3.svg" width="100%" alt="Tecnologías"></picture>
+<picture><source media="(max-width: 650px)" srcset="./panel-3-mobile.svg"><img src="./panel-3.svg" width="100%" alt="Tecnologías"></picture>
 
 <img src="./stack.svg" width="100%" alt="Aplicaciones: React, JavaScript, Flutter, Dart, Kotlin y Room. Servicios: Python, FastAPI, Node.js, MySQL, Docker y PostgreSQL.">
